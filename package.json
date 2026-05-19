@@ -1,0 +1,43 @@
+{
+	"name": "backend",
+	"version": "1.0.0",
+	"description": "Better Auth backend with Drizzle ORM",
+	"main": "dist/index.js",
+	"type": "module",
+	"scripts": {
+		"dev": "tsx watch ./src/index.ts",
+		"build": "tsc",
+		"start": "node dist/index.js",
+		"lint": "eslint src --ext .ts",
+		"lint:fix": "eslint src --ext .ts --fix",
+		"type-check": "tsc --noEmit",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "tsx src/drizzle/migrate.ts"
+	},
+	"keywords": [
+		"better-auth",
+		"authentication",
+		"drizzle",
+		"mysql"
+	],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"@types/express": "^5.0.6",
+		"@types/node": "^25.9.0",
+		"@typescript-eslint/eslint-plugin": "^7.18.0",
+		"@typescript-eslint/parser": "^7.18.0",
+		"drizzle-kit": "^0.31.10",
+		"eslint": "^8.57.1",
+		"tsx": "^4.22.2",
+		"typescript": "^6.0.3"
+	},
+	"dependencies": {
+		"@better-auth/infra": "^0.2.8",
+		"better-auth": "^1.6.11",
+		"dotenv": "^17.4.2",
+		"drizzle-orm": "^0.45.2",
+		"express": "^5.2.1",
+		"mysql2": "^3.22.3"
+	}
+}
